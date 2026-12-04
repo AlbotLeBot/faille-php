@@ -1,6 +1,6 @@
 # Revue de presse cyber : site éducatif
 
-Petit site statique (HTML, CSS, JavaScript purs) créé pour la revue de presse BTS CIEL n°1, octobre 2026. Il couvre trois actualités : une faille dans PHP, une fuite de données en Hauts-de-France et un nombre record de correctifs Microsoft.
+Petit site statique (HTML, CSS, JavaScript purs) créé pour la revue de presse BTS CIEL n°1, octobre 2026. Il couvre les cinq actualités de la revue de presse : une faille dans PHP, une fuite de données en Hauts-de-France, un nombre record de correctifs Microsoft, la directive européenne NIS2 et le Wi-Fi 7 dans les box 5G.
 
 ## Utilisation
 
@@ -10,10 +10,12 @@ Double-clique sur `index.html`. Aucune installation n'est nécessaire. La police
 
 | Page | Contenu | Script |
 |---|---|---|
-| `index.html` | Accueil : 3 cartes vers les analyses, quiz du mois (6 questions), lexique complet, toutes les sources | `script.js`, `index.js` |
+| `index.html` | Accueil : 5 cartes vers les analyses, quiz du mois (8 questions), lexique complet, toutes les sources | `script.js`, `index.js` |
 | `php.html` | Faille PHP : jauge CVSS, chronologie, schéma, outil de version, étapes, questions de réflexion, quiz PHP | `script.js`, `php.js` |
 | `fuite-donnees.html` | Fuite Hauts-de-France : chiffres clés animés, schéma du sous-traitant, jeu « Vrai ou faux message ? », que faire, questions de réflexion | `script.js`, `fuite.js` |
 | `microsoft.html` | Patch Tuesday : compteur, mini-calendrier d'octobre 2026, encadrés zero-day et VPN Ivanti, exercice « Par quoi je commence ? », questions de réflexion | `script.js`, `microsoft.js` |
+| `nis2.html` | NIS2 : frise du retard (17 oct. 2024, juillet 2026, 7 oct. 2026), schéma Europe, France, entreprises avec l'ANSSI et le ReCyF, exercice « Vrai ou faux ? » (5 affirmations), questions de réflexion | `script.js`, `nis2.js` |
+| `wifi7.html` | Wi-Fi 7 : comparatif 8 flux contre 16 flux (voies animées), bande 6 GHz, outil « Le maillon le plus lent », questions de réflexion | `script.js`, `wifi7.js` |
 
 Autres fichiers :
 
@@ -23,6 +25,8 @@ Autres fichiers :
 - `index.js` : questions du quiz du mois.
 - `fuite.js` : messages fictifs du jeu (aucune vraie adresse).
 - `microsoft.js` : machines fictives et `checkPriority` (logique testable avec node).
+- `nis2.js` : affirmations « Vrai ou faux ? » et `checkAnswer` / `computeScore` (testables avec node).
+- `wifi7.js` : `parseDebit` et `analyserDebits` pour « Le maillon le plus lent » (testables avec node).
 
 ## Règles de l'outil de version (php.html)
 
@@ -35,12 +39,16 @@ Autres fichiers :
 
 Ordre de priorité : exposée à Internet ET faille déjà exploitée, puis faille déjà exploitée, puis exposée à Internet, puis le reste. Les machines au même niveau peuvent être dans n'importe quel ordre.
 
+## Outil « Le maillon le plus lent » (wifi7.html)
+
+L'élève saisit 2 ou 3 débits en Mbit/s (connexion internet, Wi-Fi, appareil). Aucune valeur par défaut : les nombres dans les cases sont des exemples. Les cases vides sont ignorées, un texte, un nombre négatif ou 0 donne un message d'aide. Le plus petit débit saisi est mis en évidence : c'est lui qui limite le débit réel.
+
 ## Tests rapides
 
 ```
-node --check script.js php.js index.js fuite.js microsoft.js
+node --check script.js php.js index.js fuite.js microsoft.js nis2.js wifi7.js
 ```
 
 ## Sources
 
-Revue de presse BTS CIEL n°1, octobre 2026. Aucune information n'a été ajoutée en dehors de ce document. Les messages du jeu et les machines de l'exercice sont fictifs.
+Revue de presse BTS CIEL n°1, octobre 2026. Aucune information n'a été ajoutée en dehors de ce document. Les messages du jeu et les machines de l'exercice sont fictifs. Dans le quiz du mois, les questions 7 et 8 portent sur NIS2 et le Wi-Fi 7.

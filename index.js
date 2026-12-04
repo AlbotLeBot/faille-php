@@ -17,12 +17,18 @@ var QUIZ_MOIS = [
     e: "C'est le « Patch Tuesday ». En octobre 2026, c'était le mardi 13." },
   { q: "Environ combien de failles le Patch Tuesday d'octobre 2026 a-t-il corrigées ?",
     o: ["Environ 14", "Environ 140", "Environ 1 400", "Environ 14 000"], a: 2,
-    e: "Environ 1 400 failles : c'est un record." }
+    e: "Environ 1 400 failles : c'est un record." },
+  { q: "Quelle agence française de l'État s'occupe de la cybersécurité, et quelle directive européenne impose de nouvelles règles aux entreprises ?",
+    o: ["L'ANSSI, et la directive NIS2", "L'ANSSI, et le Patch Tuesday", "Microsoft, et la directive NIS2"], a: 0,
+    e: "L'ANSSI est l'agence française de cybersécurité, et la directive européenne NIS2 oblige de nombreuses entreprises et administrations à mieux se protéger." },
+  { q: "Quelle bande de fréquences le Wi-Fi 7 utilise-t-il particulièrement ?",
+    o: ["La bande 6 GHz", "La bande 16 GHz", "La bande 8 GHz"], a: 0,
+    e: "Le Wi-Fi 7 utilise particulièrement la bande 6 GHz, peu encombrée." }
 ];
 
 if (typeof document !== "undefined") {
   document.addEventListener("DOMContentLoaded", function () {
-    Site.initQuiz(QUIZ_MOIS, "Relis les trois pages d'analyse, puis recommence.");
+    Site.initQuiz(QUIZ_MOIS, "Relis les cinq pages d'analyse, puis recommence.");
   });
 }
 
