@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuite de données en Hauts-de-France – Revue de presse cyber</title>
+<meta name="description" content="Le 3 octobre 2026, la Région Hauts-de-France annonce le piratage de deux prestataires, Atexo et Docaposte. Explications, jeu « Vrai ou faux message ? » et conseils.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="brand" href="index.html">Revue cyber</a>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="php.html">PHP</a></li>
+      <li><a href="fuite-donnees.html" aria-current="page">Fuite de données</a></li>
+      <li><a href="microsoft.html">Microsoft</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="contenu">
+<section class="hero" id="haut" aria-labelledby="titre">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="meta">Revue de presse BTS CIEL n°1 · annonce du 3 octobre 2026 · cybersécurité, protection des données</p>
+      <h1 id="titre">Fuite de données dans la région Hauts-de-France</h1>
+      <p class="lead">Le 3 octobre 2026, la Région a annoncé que deux de ses prestataires informatiques, Atexo et Docaposte, avaient été piratés. Des données de lycéens et d'apprentis ont fuité.</p>
+      <p><a class="btn" href="#jeu">Jouer : vrai ou faux message ?</a></p>
+    </div>
+    <div class="figs">
+      <figure class="fig fig-alert" aria-label="Jusqu'à 515 000 personnes sur la plateforme d'Atexo">
+        <span class="fig-num" aria-hidden="true"><span data-to="515000">515 000</span></span>
+        <span class="fig-label">personnes au maximum, sur la plateforme d'Atexo (selon la Région)</span>
+      </figure>
+      <figure class="fig" aria-label="Environ 30 000 personnes sur la plateforme de Docaposte">
+        <span class="fig-num" aria-hidden="true">~<span data-to="30000">30 000</span></span>
+        <span class="fig-label">personnes environ, sur la plateforme de Docaposte</span>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ce-qui-s-est-passe" aria-labelledby="h-passe">
+  <div class="wrap">
+    <h2 id="h-passe">Ce qui s'est passé</h2>
+    <div class="cols">
+      <div class="prose">
+        <p>Atexo et Docaposte gèrent pour la Région les <strong>aides régionales</strong> et la <strong>carte Génération #HDF</strong>, destinée aux lycéens et aux apprentis. Les deux entreprises ont été piratées.</p>
+        <p>Selon la Région, les données de <strong>jusqu'à 515 000 personnes</strong> sur la plateforme d'Atexo ont fuité, plus <strong>environ 30 000</strong> sur celle de Docaposte. Il y a notamment des <strong>RIB</strong> et des <strong>contrats d'apprentissage</strong>.</p>
+        <p>Un pirate affirme en avoir volé davantage. Ce n'est <strong>pas confirmé</strong>.</p>
+      </div>
+      <aside class="callout" aria-label="Pourquoi c'est important">
+        <h3>Pourquoi c'est important</h3>
+        <p>L'attaque n'a pas visé la Région directement, mais ses <strong>prestataires</strong>. Quand une entreprise confie des données à un sous-traitant, la sécurité du sous-traitant devient aussi son problème.</p>
+        <p>Les victimes doivent se méfier des faux e-mails et SMS qui utilisent ces informations pour les piéger : c'est le <strong>phishing</strong>.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="comment-ca-marche" aria-labelledby="h-marche">
+  <div class="wrap">
+    <h2 id="h-marche">Le chemin des données</h2>
+    <p class="intro">La Région confie des données à des prestataires. L'attaque passe par le sous-traitant, pas par la Région.</p>
+
+    <div class="schema schema-3" role="group" aria-label="Schéma : la Région confie des données à ses prestataires Atexo et Docaposte, qui détiennent les données des lycéens et apprentis. L'attaque passe par les prestataires.">
+      <div class="node"><b>La Région</b><span>confie les aides régionales et la carte Génération #HDF</span></div>
+      <div class="arrow" aria-hidden="true"></div>
+      <div class="node node-bad"><b>Atexo et Docaposte</b><span>prestataires informatiques</span><em>L'attaque passe ici</em></div>
+      <div class="arrow" aria-hidden="true"></div>
+      <div class="node"><b>Données des lycéens et apprentis</b><span>dont des RIB et des contrats d'apprentissage</span></div>
+    </div>
+    <p class="note">La Région n'a pas été attaquée directement : ce sont ses sous-traitants qui l'ont été.</p>
+  </div>
+</section>
+
+<section class="sec" id="jeu" aria-labelledby="h-jeu">
+  <div class="wrap narrow">
+    <h2 id="h-jeu">Vrai ou faux message ?</h2>
+    <p class="intro">Pour chaque message, dis s'il est <strong>fiable</strong> ou si c'est un <strong>piège</strong>. Les indices s'affichent ensuite. Attention : tous les messages ne sont pas des pièges.</p>
+    <p class="banner">Exemples fictifs pour s'entraîner</p>
+    <div id="msgs" class="msgs"></div>
+    <div id="game-score" class="score-box" role="status" aria-live="polite"></div>
+    <p><button class="btn btn-ghost" type="button" id="game-reset">Recommencer</button></p>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="que-faire" aria-labelledby="h-faire">
+  <div class="wrap">
+    <h2 id="h-faire">Que faire si mes données ont fuité ?</h2>
+    <p class="intro">Conseils généraux pour se protéger des messages piégés.</p>
+    <ol class="steps">
+      <li><h3>Se méfier</h3><p>Tout message inattendu qui parle de tes données, d'argent ou d'un compte bloqué peut être un piège.</p></li>
+      <li><h3>Ne pas cliquer</h3><p>Ne pas ouvrir les liens ni les pièces jointes, et ne répondre à aucune demande de RIB ou de mot de passe.</p></li>
+      <li><h3>Vérifier</h3><p>Contacter l'organisme par un canal officiel que tu connais déjà (application, site habituel, numéro habituel).</p></li>
+      <li><h3>Surveiller et signaler</h3><p>Surveiller son compte bancaire et signaler les messages suspects sur <a href="https://cybermalveillance.gouv.fr" rel="noopener noreferrer">cybermalveillance.gouv.fr</a>.</p></li>
+    </ol>
+
+    <h3 class="sub">Questions de réflexion</h3>
+    <div class="acc-group">
+      <p class="year">1re année</p>
+      <details>
+        <summary>Quels conseils donneriez-vous à un lycéen dont les données ont fuité ?</summary>
+        <div class="ans">
+          <ul>
+            <li>se méfier de tous les messages inattendus, même s'ils citent son nom ou des informations exactes ;</li>
+            <li>ne cliquer sur aucun lien et ne donner ni mot de passe ni RIB ;</li>
+            <li>vérifier l'information auprès de l'organisme par un canal officiel qu'il connaît déjà ;</li>
+            <li>surveiller son compte bancaire et prévenir ses parents ou son entourage si besoin ;</li>
+            <li>signaler les messages suspects sur cybermalveillance.gouv.fr.</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Comment reconnaître un faux message ?</summary>
+        <div class="ans">
+          <p>Quelques indices à chercher, comme dans le jeu ci-dessus :</p>
+          <ul>
+            <li>un expéditeur ou une adresse bizarre ;</li>
+            <li>un ton d'urgence ou de menace ;</li>
+            <li>un lien raccourci ou une adresse qui ne ressemble pas à celle de l'organisme ;</li>
+            <li>une demande de mot de passe, de RIB ou de pièce d'identité ;</li>
+            <li>des fautes d'orthographe.</li>
+          </ul>
+          <p>Un seul indice ne suffit pas toujours : en cas de doute, on vérifie par un autre canal.</p>
+        </div>
+      </details>
+      <p class="year">2e année</p>
+      <details>
+        <summary>Quelles exigences de sécurité une entreprise devrait-elle écrire dans le contrat avec un prestataire ?</summary>
+        <div class="ans">
+          <p>Le contrat doit rappeler que la sécurité du sous-traitant devient aussi son problème. On peut y prévoir par exemple :</p>
+          <ul>
+            <li>des mesures de sécurité minimales à respecter pour protéger les données confiées ;</li>
+            <li>l'obligation de prévenir rapidement le client en cas d'incident ;</li>
+            <li>la limitation des données collectées et de leur durée de conservation à ce qui est nécessaire ;</li>
+            <li>la possibilité de contrôler ou d'auditer le prestataire ;</li>
+            <li>des mises à jour de sécurité régulières ;</li>
+            <li>des règles claires sur la restitution ou la suppression des données à la fin du contrat.</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+    <p class="note">Un mot t'échappe (phishing, sous-traitant…) ? Va voir le <a href="index.html#lexique">lexique de l'accueil</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h2>Sources de cette page</h2>
+      <ul>
+        <li>« Hauts-de-France : cyberattaque chez Atexo et Docaposte » (Leto)</li>
+        <li>« Plus de 500 000 personnes touchées » (AFP)</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Pour aller plus loin</h2>
+      <ul>
+        <li><a href="https://cert.ssi.gouv.fr" rel="noopener noreferrer">cert.ssi.gouv.fr</a></li>
+        <li><a href="https://cybermalveillance.gouv.fr" rel="noopener noreferrer">cybermalveillance.gouv.fr</a></li>
+        <li><a href="index.html">Retour à l'accueil</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="wrap credit">Projet BTS CIEL – octobre 2026</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="fuite.js"></script>
+</body>
+</html>

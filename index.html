@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Faille PHP : ce qu'il faut comprendre – Revue de presse BTS CIEL</title>
-<meta name="description" content="Deux failles très graves (9,2 sur 10) dans PHP, corrigées en urgence le 21 octobre 2026. Explications, outil de vérification de version, quiz et lexique.">
+<title>Revue de presse cyber – octobre 2026 – BTS CIEL</title>
+<meta name="description" content="Revue de presse BTS CIEL n°1, octobre 2026 : une faille dans PHP, une fuite de données en Hauts-de-France et un nombre record de correctifs Microsoft. Quiz et lexique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
@@ -15,196 +15,58 @@
 
 <header class="top">
   <nav class="nav" aria-label="Navigation principale">
-    <a class="brand" href="#haut">Faille PHP</a>
+    <a class="brand" href="index.html">Revue cyber</a>
     <ul>
-      <li><a href="#ce-qui-s-est-passe">Ce qui s'est passé</a></li>
-      <li><a href="#comment-ca-marche">Comment ça marche</a></li>
-      <li><a href="#suis-je-concerne">Suis-je concerné ?</a></li>
-      <li><a href="#que-faire">Que faire ?</a></li>
-      <li><a href="#quiz">Quiz</a></li>
-      <li><a href="#lexique">Lexique</a></li>
+      <li><a href="index.html" aria-current="page">Accueil</a></li>
+      <li><a href="php.html">PHP</a></li>
+      <li><a href="fuite-donnees.html">Fuite de données</a></li>
+      <li><a href="microsoft.html">Microsoft</a></li>
     </ul>
   </nav>
 </header>
 
 <main id="contenu">
-<section class="hero" id="haut" aria-labelledby="titre">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <p class="meta">Revue de presse BTS CIEL n°1 · article du jeudi 22 octobre 2026 · cybersécurité, serveurs web</p>
-      <h1 id="titre">PHP : une faille très grave sur des millions de sites web</h1>
-      <p class="lead">Le 21 octobre 2026, les développeurs de PHP ont publié en urgence des mises à jour pour corriger deux failles critiques. Un pirate peut prendre le contrôle d'un serveur à distance, sans mot de passe.</p>
-      <p><a class="btn" href="#suis-je-concerne">Tester ma version de PHP</a></p>
-    </div>
-    <figure class="gauge" aria-label="Jauge de gravité CVSS : 9,2 sur 10">
-      <svg viewBox="0 0 320 190" role="img" aria-labelledby="gauge-t">
-        <title id="gauge-t">Jauge CVSS à 9,2 sur 10, zone critique</title>
-        <defs>
-          <linearGradient id="gg" x1="0" x2="1">
-            <stop offset="0" stop-color="#2EC4B6"/>
-            <stop offset=".45" stop-color="#F4B942"/>
-            <stop offset="1" stop-color="#E5383B"/>
-          </linearGradient>
-        </defs>
-        <path d="M30 170 A130 130 0 0 1 290 170" fill="none" stroke="#2a3350" stroke-width="22" stroke-linecap="round"/>
-        <path id="gauge-arc" d="M30 170 A130 130 0 0 1 290 170" fill="none" stroke="url(#gg)" stroke-width="22" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
-        <g id="gauge-needle" style="transform-origin:160px 170px">
-          <line x1="160" y1="170" x2="160" y2="52" stroke="#EEF1F6" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="160" cy="170" r="9" fill="#EEF1F6"/>
-        </g>
-        <text x="30" y="188" fill="#9aa6c4" font-size="12" text-anchor="middle">0</text>
-        <text x="290" y="188" fill="#9aa6c4" font-size="12" text-anchor="middle">10</text>
-      </svg>
-      <figcaption>
-        <span class="score"><span id="score-num">0,0</span><small> / 10</small></span>
-        <span class="score-label">Gravité CVSS : critique, pour chacune des deux failles</span>
-      </figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="sec" id="ce-qui-s-est-passe" aria-labelledby="h-passe">
+<section class="hero hero-home" id="haut" aria-labelledby="titre">
   <div class="wrap">
-    <h2 id="h-passe">Ce qui s'est passé</h2>
-    <div class="cols">
-      <div class="prose">
-        <p>PHP est un langage de programmation qui fait fonctionner une grande partie des sites web, par exemple les sites WordPress. Le 21 octobre 2026, ses développeurs ont publié en urgence des mises à jour pour corriger <strong>deux failles très graves</strong>, notées 9,2 sur 10.</p>
-        <p>Avec ces failles, un pirate peut <strong>prendre le contrôle d'un serveur à distance, sans mot de passe</strong>.</p>
-        <p>Les informations sur ces failles ont fuité avant la publication du correctif, ce qui a rendu la situation délicate. Des programmes d'attaque de démonstration circulent déjà.</p>
-      </div>
-      <aside class="callout" aria-label="Pourquoi c'est important">
-        <h3>Pourquoi c'est important</h3>
-        <p>La faille est dans <strong>PHP lui-même</strong>, pas dans le site. Même un site bien programmé est concerné tant que le serveur n'est pas mis à jour.</p>
-      </aside>
-    </div>
-
-    <h3 class="sub">La chronologie</h3>
-    <ol class="timeline">
-      <li>
-        <span class="dot dot-amber" aria-hidden="true"></span>
-        <h4>Les informations fuitent</h4>
-        <p>Des détails sur les failles sont connus avant la publication du correctif.</p>
-      </li>
-      <li>
-        <span class="dot dot-teal" aria-hidden="true"></span>
-        <h4>21 octobre : correctifs en urgence</h4>
-        <p>Les développeurs de PHP publient des mises à jour pour les deux failles.</p>
-      </li>
-      <li>
-        <span class="dot dot-red" aria-hidden="true"></span>
-        <h4>Des démos d'attaque circulent</h4>
-        <p>Des programmes d'attaque de démonstration sont déjà en circulation.</p>
-      </li>
-    </ol>
+    <p class="meta">Revue de presse BTS CIEL n°1 · octobre 2026</p>
+    <h1 id="titre">Revue de presse cyber – octobre 2026</h1>
+    <p class="lead">Trois actualités du mois à comprendre : une faille très grave dans PHP, une fuite de données chez des prestataires de la région Hauts-de-France, et un nombre record de correctifs chez Microsoft. Choisis une page, puis teste-toi avec le quiz du mois.</p>
   </div>
 </section>
 
-<section class="sec sec-alt" id="comment-ca-marche" aria-labelledby="h-marche">
+<section class="sec" id="failles" aria-labelledby="h-failles">
   <div class="wrap">
-    <h2 id="h-marche">Comment ça marche</h2>
-    <p class="intro">Quand on ouvre un site, la demande traverse plusieurs étages. La faille se trouve à l'un d'eux : PHP. Le code du site, lui, n'est pas en cause.</p>
-
-    <div class="schema" role="group" aria-label="Schéma : Internet, serveur web, PHP, site. La faille est dans PHP.">
-      <div class="node"><b>Internet</b><span>le visiteur ou le pirate</span></div>
-      <div class="arrow" aria-hidden="true"></div>
-      <div class="node"><b>Serveur web</b><span>reçoit la demande</span></div>
-      <div class="arrow" aria-hidden="true"></div>
-      <div class="node node-bad"><b>PHP</b><span>exécute le programme</span><em>La faille est ici</em></div>
-      <div class="arrow" aria-hidden="true"></div>
-      <div class="node"><b>Le site</b><span>pages, articles, comptes</span></div>
-    </div>
-
-    <div class="cols cols-2">
-      <div class="prose">
-        <p>PHP est le « moteur » qui fait tourner le site. Si le moteur a un défaut, un pirate peut s'en servir sans passer par le site et sans mot de passe, et faire tourner ses propres commandes sur le serveur : c'est ce qu'on appelle une <strong>exécution de code à distance</strong>.</p>
-      </div>
-      <div class="prose">
-        <p>C'est pour cela que bien programmer son site ne suffit pas. Il faut aussi que le serveur utilise une <strong>version de PHP corrigée</strong>. Cette page n'explique volontairement aucun détail d'exploitation.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="suis-je-concerne" aria-labelledby="h-concerne">
-  <div class="wrap">
-    <h2 id="h-concerne">Suis-je concerné ?</h2>
-    <div class="cols">
-      <div class="prose">
-        <p>Pour connaître la version de PHP d'un serveur, tape cette commande dans un terminal :</p>
-        <p><code class="cmd">php -v</code></p>
-        <p>Elle affiche une ligne du type « PHP 8.3.20 ». Recopie le numéro dans l'outil.</p>
-        <table class="rules">
-          <caption>Versions corrigées (révision du 21 octobre 2026)</caption>
-          <thead><tr><th scope="col">Branche</th><th scope="col">Version minimale corrigée</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">8.2</th><td>8.2.35</td></tr>
-            <tr><th scope="row">8.3</th><td>8.3.36</td></tr>
-            <tr><th scope="row">8.4</th><td>8.4.27</td></tr>
-            <tr><th scope="row">8.5</th><td>8.5.12</td></tr>
-            <tr><th scope="row">8.1 et avant</th><td>plus de correctifs officiels</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <form class="tool" id="form-version" novalidate>
-        <label for="version">Numéro de version PHP</label>
-        <div class="row">
-          <input id="version" name="version" type="text" inputmode="decimal" autocomplete="off" placeholder="ex. 8.3.20" aria-describedby="aide-version" spellcheck="false">
-          <button class="btn" type="submit">Vérifier</button>
-        </div>
-        <p id="aide-version" class="hint">Format : chiffres séparés par des points, par exemple 8.4.10.</p>
-        <div id="resultat" class="result" role="status" aria-live="polite"></div>
-      </form>
+    <h2 id="h-failles">Les trois actualités</h2>
+    <div class="cards">
+      <a class="card card-php" href="php.html">
+        <span class="card-date">21 octobre 2026</span>
+        <h3>PHP : une faille très grave sur des millions de sites web</h3>
+        <p>Deux failles critiques dans PHP peuvent permettre de prendre le contrôle d'un serveur à distance, sans mot de passe.</p>
+        <span class="badge">Gravité critique · CVSS 9,2 / 10</span>
+        <span class="more">Lire l'analyse →</span>
+      </a>
+      <a class="card card-fuite" href="fuite-donnees.html">
+        <span class="card-date">3 octobre 2026</span>
+        <h3>Fuite de données dans la région Hauts-de-France</h3>
+        <p>Deux prestataires informatiques de la Région ont été piratés : les données de lycéens et d'apprentis ont fuité.</p>
+        <span class="badge">Protection des données · jusqu'à 515 000 personnes</span>
+        <span class="more">Lire l'analyse →</span>
+      </a>
+      <a class="card card-ms" href="microsoft.html">
+        <span class="card-date">13 octobre 2026</span>
+        <h3>Microsoft : un nombre record de correctifs en octobre</h3>
+        <p>Le Patch Tuesday d'octobre corrige environ 1 400 failles, dont une déjà utilisée par des pirates dans Windows.</p>
+        <span class="badge">Maintenance des systèmes · ~1 400 failles</span>
+        <span class="more">Lire l'analyse →</span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="sec sec-alt" id="que-faire" aria-labelledby="h-faire">
-  <div class="wrap">
-    <h2 id="h-faire">Que faire ?</h2>
-    <p class="intro">Seule vraie solution : passer à une version corrigée (8.2.35, 8.3.36, 8.4.27 ou 8.5.12), puis redémarrer le service.</p>
-    <ol class="steps">
-      <li><h3>Inventorier</h3><p>Faire la liste de tous ses serveurs qui utilisent PHP, avec leur version.</p></li>
-      <li><h3>Mettre à jour</h3><p>Passer à une version corrigée de sa branche. Les versions 8.1 et avant ne reçoivent plus de correctifs : il faut changer de branche.</p></li>
-      <li><h3>Redémarrer</h3><p>Relancer PHP-FPM ou le serveur web pour que la nouvelle version soit vraiment utilisée.</p></li>
-      <li><h3>Vérifier</h3><p>Contrôler le numéro de version avec <code>php -v</code> et s'assurer que le site fonctionne.</p></li>
-    </ol>
-
-    <h3 class="sub">Questions de réflexion</h3>
-    <div class="acc-group">
-      <p class="year">1re année</p>
-      <details>
-        <summary>Pourquoi faut-il redémarrer le service après une mise à jour ?</summary>
-        <div class="ans"><p>Un service en marche garde en mémoire l'ancienne version du programme. Installer la mise à jour change les fichiers sur le disque, mais le service continue de tourner avec l'ancien code tant qu'on ne le relance pas. Le serveur reste donc vulnérable. Il faut redémarrer PHP-FPM ou le serveur web pour charger la version corrigée.</p></div>
-      </details>
-      <details>
-        <summary>Que risque une entreprise qui garde un vieux serveur sans le mettre à jour ?</summary>
-        <div class="ans"><p>Elle risque de se faire prendre le contrôle de son serveur par un pirate : vol ou destruction de données, site modifié ou hors service, point d'entrée vers le reste du réseau. Ici, des programmes d'attaque de démonstration circulent déjà. Les anciennes versions (PHP 8.1 et avant) ne reçoivent plus de correctifs officiels : elles restent exposées.</p></div>
-      </details>
-      <p class="year">2e année</p>
-      <details>
-        <summary>Comment un administrateur retrouve-t-il tous les serveurs PHP de son réseau ?</summary>
-        <div class="ans"><p>En faisant un inventaire : consulter la liste de ses machines et de ses applications (outil d'inventaire ou documentation du réseau), puis contrôler sur chaque serveur la version de PHP avec <code>php -v</code>. Il ne faut pas oublier les serveurs rarement utilisés, les environnements de test et les sites d'anciens projets.</p></div>
-      </details>
-      <details>
-        <summary>Quelles mesures provisoires peut-il prendre en attendant de mettre à jour ?</summary>
-        <div class="ans">
-          <p>Ces mesures réduisent le risque mais ne remplacent pas la mise à jour :</p>
-          <ul>
-            <li>limiter l'exposition : ne laisser accessibles depuis internet que les serveurs qui en ont vraiment besoin ;</li>
-            <li>surveiller les journaux pour repérer des activités inhabituelles ;</li>
-            <li>utiliser un pare-feu applicatif (WAF) devant les sites ;</li>
-            <li>se tenir informé des recommandations du CERT-FR.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="quiz" aria-labelledby="h-quiz">
+<section class="sec sec-alt" id="quiz" aria-labelledby="h-quiz">
   <div class="wrap narrow">
-    <h2 id="h-quiz">Quiz</h2>
-    <p class="intro">Six questions pour vérifier ce que tu as retenu.</p>
+    <h2 id="h-quiz">Quiz du mois</h2>
+    <p class="intro">Six questions sur les trois actualités. Un mot t'échappe ? Regarde le <a href="#lexique">lexique</a> plus bas.</p>
     <form id="quiz-form" novalidate>
       <div id="quiz-questions"></div>
       <div class="quiz-actions">
@@ -216,7 +78,7 @@
   </div>
 </section>
 
-<section class="sec sec-alt" id="lexique" aria-labelledby="h-lexique">
+<section class="sec" id="lexique" aria-labelledby="h-lexique">
   <div class="wrap">
     <h2 id="h-lexique">Lexique</h2>
     <dl class="lex">
@@ -226,6 +88,9 @@
       <div><dt>Exécution de code à distance</dt><dd>Un pirate fait tourner ses propres commandes sur votre machine depuis internet.</dd></div>
       <div><dt>Zero-day</dt><dd>Faille utilisée ou connue avant qu'un correctif existe.</dd></div>
       <div><dt>Correctif / patch</dt><dd>Mise à jour qui répare une faille.</dd></div>
+      <div><dt>Patch Tuesday</dt><dd>Jour où Microsoft publie ses mises à jour de sécurité : le deuxième mardi de chaque mois.</dd></div>
+      <div><dt>Phishing</dt><dd>Faux message qui cherche à voler vos informations.</dd></div>
+      <div><dt>Sous-traitant / prestataire</dt><dd>Entreprise à qui l'on confie une partie de son travail ou de ses données.</dd></div>
       <div><dt>ANSSI / CERT-FR</dt><dd>Agence de l'État pour la cybersécurité et son centre d'alerte.</dd></div>
     </dl>
   </div>
@@ -237,9 +102,13 @@
     <div>
       <h2>Sources</h2>
       <ul>
-        <li>« PHP2Shell : failles critiques corrigées » (Help Net Security)</li>
-        <li>« Critical Vulnerabilities in PHP » (CERT-EU)</li>
-        <li>« PHP : deux failles critiques » (IT-Connect)</li>
+        <li>PHP : « PHP2Shell : failles critiques corrigées » (Help Net Security)</li>
+        <li>PHP : « Critical Vulnerabilities in PHP » (CERT-EU)</li>
+        <li>PHP : « PHP : deux failles critiques » (IT-Connect)</li>
+        <li>Fuite de données : « Hauts-de-France : cyberattaque chez Atexo et Docaposte » (Leto)</li>
+        <li>Fuite de données : « Plus de 500 000 personnes touchées » (AFP)</li>
+        <li>Microsoft : « Patch Tuesday octobre 2026 » (BleepingComputer)</li>
+        <li>Microsoft : « Patch Tuesday octobre 2026, récapitulatif » (IT-Connect)</li>
       </ul>
     </div>
     <div>
@@ -254,5 +123,6 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="index.js"></script>
 </body>
 </html>
