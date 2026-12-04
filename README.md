@@ -10,23 +10,25 @@ Double-clique sur `index.html`. Aucune installation n'est nécessaire. La police
 
 | Page | Contenu | Script |
 |---|---|---|
-| `index.html` | Accueil : 5 cartes vers les analyses, quiz du mois (8 questions), lexique complet, toutes les sources | `script.js`, `index.js` |
-| `php.html` | Faille PHP : jauge CVSS, chronologie, schéma, outil de version, étapes, questions de réflexion, quiz PHP | `script.js`, `php.js` |
-| `fuite-donnees.html` | Fuite Hauts-de-France : chiffres clés animés, schéma du sous-traitant, jeu « Vrai ou faux message ? », que faire, questions de réflexion | `script.js`, `fuite.js` |
-| `microsoft.html` | Patch Tuesday : compteur, mini-calendrier d'octobre 2026, encadrés zero-day et VPN Ivanti, exercice « Par quoi je commence ? », questions de réflexion | `script.js`, `microsoft.js` |
-| `nis2.html` | NIS2 : frise du retard (17 oct. 2024, juillet 2026, 7 oct. 2026), schéma Europe, France, entreprises avec l'ANSSI et le ReCyF, exercice « Vrai ou faux ? » (5 affirmations), questions de réflexion | `script.js`, `nis2.js` |
-| `wifi7.html` | Wi-Fi 7 : comparatif 8 flux contre 16 flux (voies animées), bande 6 GHz, outil « Le maillon le plus lent », questions de réflexion | `script.js`, `wifi7.js` |
+| `index.html` (racine) | Accueil : 5 cartes vers les analyses, quiz du mois (8 questions), lexique complet, toutes les sources | `js/script.js`, `js/index.js` |
+| `pages/php.html` | Faille PHP : jauge CVSS, chronologie, schéma, outil de version, étapes, questions de réflexion, quiz PHP | `js/script.js`, `js/php.js` |
+| `pages/fuite-donnees.html` | Fuite Hauts-de-France : chiffres clés animés, schéma du sous-traitant, jeu « Vrai ou faux message ? », que faire, questions de réflexion | `js/script.js`, `js/fuite.js` |
+| `pages/microsoft.html` | Patch Tuesday : compteur, mini-calendrier d'octobre 2026, encadrés zero-day et VPN Ivanti, exercice « Par quoi je commence ? », questions de réflexion | `js/script.js`, `js/microsoft.js` |
+| `pages/nis2.html` | NIS2 : frise du retard (17 oct. 2024, juillet 2026, 7 oct. 2026), schéma Europe, France, entreprises avec l'ANSSI et le ReCyF, exercice « Vrai ou faux ? » (5 affirmations), questions de réflexion | `js/script.js`, `js/nis2.js` |
+| `pages/wifi7.html` | Wi-Fi 7 : comparatif 8 flux contre 16 flux (voies animées), bande 6 GHz, outil « Le maillon le plus lent », questions de réflexion | `js/script.js`, `js/wifi7.js` |
+
+Arborescence : `index.html`, `README.md` et `.gitignore` à la racine ; les autres pages dans `pages/`, la feuille de style dans `css/`, les scripts dans `js/`.
 
 Autres fichiers :
 
-- `style.css` : mise en page partagée (adaptée au mobile et au PC), menu avec page courante en évidence (`aria-current="page"`).
-- `script.js` : fonctions communes (compteurs animés, moteur de quiz, respect de `prefers-reduced-motion`).
-- `php.js` : jauge animée, `checkVersion` (logique testable avec node) et quiz PHP.
-- `index.js` : questions du quiz du mois.
-- `fuite.js` : messages fictifs du jeu (aucune vraie adresse).
-- `microsoft.js` : machines fictives et `checkPriority` (logique testable avec node).
-- `nis2.js` : affirmations « Vrai ou faux ? » et `checkAnswer` / `computeScore` (testables avec node).
-- `wifi7.js` : `parseDebit` et `analyserDebits` pour « Le maillon le plus lent » (testables avec node).
+- `css/style.css` : mise en page partagée (adaptée au mobile et au PC), menu avec page courante en évidence (`aria-current="page"`).
+- `js/script.js` : fonctions communes (compteurs animés, moteur de quiz, respect de `prefers-reduced-motion`).
+- `js/php.js` : jauge animée, `checkVersion` (logique testable avec node) et quiz PHP.
+- `js/index.js` : questions du quiz du mois.
+- `js/fuite.js` : messages fictifs du jeu (aucune vraie adresse).
+- `js/microsoft.js` : machines fictives et `checkPriority` (logique testable avec node).
+- `js/nis2.js` : affirmations « Vrai ou faux ? » et `checkAnswer` / `computeScore` (testables avec node).
+- `js/wifi7.js` : `parseDebit` et `analyserDebits` pour « Le maillon le plus lent » (testables avec node).
 
 ## Règles de l'outil de version (php.html)
 
@@ -46,7 +48,7 @@ L'élève saisit 2 ou 3 débits en Mbit/s (connexion internet, Wi-Fi, appareil).
 ## Tests rapides
 
 ```
-node --check script.js php.js index.js fuite.js microsoft.js nis2.js wifi7.js
+for f in js/*.js; do node --check "$f"; done
 ```
 
 ## Sources
