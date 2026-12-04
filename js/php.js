@@ -61,7 +61,10 @@ var QUIZ_PHP = [
     e: "Pour la branche 8.3, il faut au minimum la version 8.3.36." },
   { q: "Que dire d'un serveur qui utilise PHP 8.1 ?",
     o: ["Il est protégé, 8.1 est stable", "Il ne reçoit plus de correctifs officiels et reste exposé", "Il suffit de le redémarrer"], a: 1,
-    e: "PHP 8.1 et les versions avant ne reçoivent plus de correctifs officiels. Il faut changer de branche." }
+    e: "PHP 8.1 et les versions avant ne reçoivent plus de correctifs officiels. Il faut changer de branche." },
+  { q: "Au 23 octobre, combien de failles PHP sont signalées par le CERT-EU et le CERT-FR ?",
+    o: ["Deux", "Trois", "Dix"], a: 1,
+    e: "Les deux failles PHP2Shell (CVE-2026-109618 et CVE-2026-109619), plus une troisième, CVE-2026-115560, publiée le 23 octobre. Pour cette dernière, PHP juge les conditions d'exploitation peu probables." }
 ];
 
 /* ---------- Page ---------- */

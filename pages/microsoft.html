@@ -77,7 +77,72 @@
   </div>
 </section>
 
-<section class="sec sec-alt" id="calendrier" aria-labelledby="h-cal">
+<section class="sec sec-alt" id="en-detail" aria-labelledby="h-detail">
+  <div class="wrap det">
+    <h2 id="h-detail">En détail</h2>
+    <p class="intro">Les chiffres exacts varient selon les sources : on les donne avec leur origine.</p>
+    <aside class="maj" aria-label="Les sources ne sont pas d'accord">
+      <h3>Les sources ne sont pas d'accord</h3>
+      <p>Le total du Patch Tuesday est d'<strong>environ 1 400 failles</strong> : 1 411 selon <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/" target="_blank" rel="noopener noreferrer">BleepingComputer</a> (sans compter 348 failles corrigées plus tôt dans le mois), 1 407 selon <a href="https://www.it-connect.fr/patch-tuesday-octobre-2026-recapitulatif/" target="_blank" rel="noopener noreferrer">IT-Connect</a>. Le nombre de failles critiques diffère aussi : 70 selon BleepingComputer, 69 selon IT-Connect. Dans les deux cas, c'est un record (septembre : 973 failles selon IT-Connect).</p>
+    </aside>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>Répartition par type de faille</h3>
+        <table class="rules">
+          <caption>Selon BleepingComputer <small>(source : <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>)</small></caption>
+          <thead><tr><th scope="col">Type</th><th scope="col">Nombre</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Élévation de privilèges</th><td>677</td></tr>
+            <tr><th scope="row">Exécution de code à distance</th><td>317</td></tr>
+            <tr><th scope="row">Divulgation d'informations</th><td>254</td></tr>
+            <tr><th scope="row">Déni de service</th><td>73</td></tr>
+            <tr><th scope="row">Contournement d'une fonction de sécurité</th><td>40</td></tr>
+            <tr><th scope="row">Usurpation</th><td>28</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:.8rem">Parmi les 70 failles critiques : 57 d'exécution de code, 11 d'élévation de privilèges et 2 d'usurpation (BleepingComputer).</p>
+      </div>
+      <div class="prose">
+        <h3>Répartition par produit</h3>
+        <table class="rules">
+          <caption>Selon IT-Connect <small>(source : <a href="https://www.it-connect.fr/patch-tuesday-octobre-2026-recapitulatif/" target="_blank" rel="noopener noreferrer">IT-Connect</a>)</small></caption>
+          <thead><tr><th scope="col">Produit</th><th scope="col">Failles</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Windows</th><td>1 115</td></tr>
+            <tr><th scope="row">Office</th><td>138</td></tr>
+            <tr><th scope="row">SharePoint</th><td>36</td></tr>
+            <tr><th scope="row">SQL Server</th><td>22</td></tr>
+            <tr><th scope="row">Exchange</th><td>6</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h3>Les failles dont on parle</h3>
+    <ul>
+      <li><strong>CVE-2026-96951</strong> : le zero-day exploité, dans le Windows Shell. Il permet de contourner le « Mark of the Web ». Note CVSS : 8,8 <small>(source : <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>, <a href="https://www.it-connect.fr/patch-tuesday-octobre-2026-recapitulatif/" target="_blank" rel="noopener noreferrer">IT-Connect</a>)</small>. Il a été ajouté au catalogue des failles exploitées de la CISA (KEV), avec une échéance au 16 octobre 2026 pour les agences fédérales américaines <small>(source : <a href="https://securityaffairs.com/200965/hacking/u-s-cisa-adds-microsoft-windows-shell-flaw-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer">Security Affairs</a>)</small>.</li>
+      <li><strong>CVE-2026-108398</strong> (.NET Framework, contournement de WDAC, CVSS 8,8) et <strong>CVE-2026-92707</strong> (MessagePack-CSharp, déni de service, CVSS 5,3) : divulguées publiquement avant le correctif, mais pas exploitées <small>(source : <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>, <a href="https://www.it-connect.fr/patch-tuesday-octobre-2026-recapitulatif/" target="_blank" rel="noopener noreferrer">IT-Connect</a>)</small>.</li>
+      <li><strong>CVE-2026-104935</strong> (Ivanti Connect Secure) : contournement d'authentification, CVSS 8,6. Versions touchées selon BleepingComputer : ICS 22.8R2.4 et avant, 25.1.2.2 et avant, 25.1.1.1 et avant <small>(source : <a href="https://www.bleepingcomputer.com/news/security/ivanti-warns-of-connect-secure-zero-day-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>)</small>.</li>
+    </ul>
+
+    <aside class="maj" aria-label="À noter : mise à jour">
+      <h3>À noter : mise à jour</h3>
+      <p><strong>Ivanti Connect Secure.</strong> La revue de presse dit que la faille exploitée est corrigée depuis le 13 octobre. Selon BleepingComputer, l'exploitation visait des cas limités, et l'éditeur Volexity l'attribue à un groupe nommé UTA0576, actif depuis au moins le 3 octobre. Deux autres failles sont enchaînées avec elle, et l'une d'elles (une élévation de privilèges) n'avait pas encore de correctif à cette date. Source : <a href="https://www.bleepingcomputer.com/news/security/ivanti-warns-of-connect-secure-zero-day-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>.</p>
+    </aside>
+
+    <h3>Les fins de support</h3>
+    <ul>
+      <li>Windows 11 24H2 (éditions Famille et Pro) et Windows 10 Enterprise LTSB 2016 : dernière mise à jour en octobre 2026.</li>
+      <li>Windows Server 2012 et 2012 R2 : fin de la 3e année de mises à jour de sécurité étendues (ESU) en octobre 2026.</li>
+      <li>Exchange Server 2016 et 2019 : fin des mises à jour étendues (ESU) en octobre 2026.</li>
+      <li>Windows 11 23H2 Entreprise, Éducation et IoT : plus de mises à jour à partir de novembre.</li>
+    </ul>
+    <p class="intro" style="font-size:.95rem">Sources : <a href="https://www.it-connect.fr/patch-tuesday-octobre-2026-recapitulatif/" target="_blank" rel="noopener noreferrer">IT-Connect</a>, <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>. Le jour exact n'est pas toujours précisé.</p>
+  </div>
+</section>
+
+<section class="sec" id="calendrier" aria-labelledby="h-cal">
   <div class="wrap">
     <h2 id="h-cal">Le Patch Tuesday dans le calendrier</h2>
     <div class="cols">
@@ -102,7 +167,7 @@
   </div>
 </section>
 
-<section class="sec" id="exercice" aria-labelledby="h-exo">
+<section class="sec sec-alt" id="exercice" aria-labelledby="h-exo">
   <div class="wrap narrow">
     <h2 id="h-exo">Par quoi je commence ?</h2>
     <p class="intro">Voici cinq machines d'une petite entreprise. Classe-les de la plus urgente (en haut) à la moins urgente (en bas) avec les boutons ▲ et ▼, puis clique sur « Vérifier ».</p>
@@ -118,7 +183,7 @@
   </div>
 </section>
 
-<section class="sec sec-alt" id="que-faire" aria-labelledby="h-faire">
+<section class="sec" id="que-faire" aria-labelledby="h-faire">
   <div class="wrap">
     <h2 id="h-faire">Questions de réflexion</h2>
     <div class="acc-group">
@@ -160,8 +225,10 @@
     <div>
       <h2>Sources de cette page</h2>
       <ul>
-        <li>« Patch Tuesday octobre 2026 » (BleepingComputer)</li>
-        <li>« Patch Tuesday octobre 2026, récapitulatif » (IT-Connect)</li>
+        <li>« Microsoft October 2026 Patch Tuesday fixes 1,411 flaws, 3 zero-days » (<a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>)</li>
+        <li>« Patch Tuesday octobre 2026, récapitulatif » (<a href="https://www.it-connect.fr/patch-tuesday-octobre-2026-recapitulatif/" target="_blank" rel="noopener noreferrer">IT-Connect</a>)</li>
+        <li>« CISA adds Microsoft Windows Shell flaw to its Known Exploited Vulnerabilities catalog » (<a href="https://securityaffairs.com/200965/hacking/u-s-cisa-adds-microsoft-windows-shell-flaw-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer">Security Affairs</a>)</li>
+        <li>« Ivanti warns of Connect Secure zero-day exploited in attacks » (<a href="https://www.bleepingcomputer.com/news/security/ivanti-warns-of-connect-secure-zero-day-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>)</li>
       </ul>
     </div>
     <div>

@@ -51,7 +51,7 @@
         <span class="card-date">3 octobre 2026</span>
         <h3>Fuite de données dans la région Hauts-de-France</h3>
         <p>Deux prestataires informatiques de la Région ont été piratés : les données de lycéens et d'apprentis ont fuité.</p>
-        <span class="badge">Protection des données · jusqu'à 515 000 personnes</span>
+        <span class="badge">Protection des données · jusqu'à 515 000 personnes (selon la Région)</span>
         <span class="more">Lire l'analyse →</span>
       </a>
       <a class="card card-ms" href="pages/microsoft.html">
@@ -71,7 +71,7 @@
       <a class="card card-wifi" href="pages/wifi7.html">
         <span class="card-date">Revue d'octobre 2026</span>
         <h3>Réseaux : le Wi-Fi 7 arrive dans les box 5G</h3>
-        <p>SFR propose une Box 5G compatible Wi-Fi 7, qui gère 16 flux de données en parallèle contre 8 pour le Wi-Fi 6.</p>
+        <p>SFR propose une Box 5G compatible Wi-Fi 7, qui gèrerait 16 flux de données en parallèle contre 8 pour le Wi-Fi 6 (chiffre contesté selon les sources).</p>
         <span class="badge">Réseaux · Box 5G</span>
         <span class="more">Lire l'analyse →</span>
       </a>
@@ -111,7 +111,11 @@
       <div><dt>NIS2</dt><dd>Directive européenne qui oblige de nombreuses entreprises et administrations à mieux se protéger des cyberattaques.</dd></div>
       <div><dt>Directive européenne</dt><dd>Règle décidée par l'Europe, que chaque pays doit ensuite appliquer dans sa propre loi.</dd></div>
       <div><dt>ReCyF</dt><dd>Guide de bonnes pratiques de cybersécurité publié par l'ANSSI.</dd></div>
-      <div><dt>Wi-Fi 7</dt><dd>Version du Wi-Fi qui utilise la bande 6 GHz et gère 16 flux de données en parallèle, contre 8 pour le Wi-Fi 6.</dd></div>
+      <div><dt>Wi-Fi 7</dt><dd>Version du Wi-Fi (norme 802.11be) qui peut utiliser la bande 6 GHz et gère 16 flux de données en parallèle, contre 8 pour le Wi-Fi 6 (selon Selectra : Wikipédia indique 8 flux pour les deux).</dd></div>
+      <div><dt>802.11be</dt><dd>Nom technique de la norme Wi-Fi 7 (IEEE 802.11be-2024). Le Wi-Fi 6 est le 802.11ax.</dd></div>
+      <div><dt>MLO (Multi-Link Operation)</dt><dd>Un appareil Wi-Fi 7 utilise plusieurs bandes à la fois (par exemple 5 et 6 GHz) pour un débit plus stable et moins de latence.</dd></div>
+      <div><dt>KEV (catalogue CISA)</dt><dd>Liste, tenue par l'agence américaine CISA, des failles que l'on sait déjà exploitées. Les agences fédérales américaines ont une date limite pour les corriger.</dd></div>
+      <div><dt>Mark of the Web</dt><dd>Marque que Windows ajoute aux fichiers venus d'internet pour avertir l'utilisateur. Contourner cette marque supprime l'avertissement.</dd></div>
       <div><dt>Bande de fréquences</dt><dd>Zone de fréquences radio utilisée pour transmettre le signal. Plus elle est encombrée, plus les réseaux se gênent.</dd></div>
       <div><dt>Débit (Mbit/s)</dt><dd>Quantité de données transmises par seconde. Le débit réel est limité par le maillon le plus lent.</dd></div>
     </dl>
@@ -124,17 +128,27 @@
     <div>
       <h2>Sources</h2>
       <ul>
-        <li>PHP : « PHP2Shell : failles critiques corrigées » (Help Net Security)</li>
-        <li>PHP : « Critical Vulnerabilities in PHP » (CERT-EU)</li>
-        <li>PHP : « PHP : deux failles critiques » (IT-Connect)</li>
-        <li>Fuite de données : « Hauts-de-France : cyberattaque chez Atexo et Docaposte » (Leto)</li>
-        <li>Fuite de données : « Plus de 500 000 personnes touchées » (AFP)</li>
-        <li>Microsoft : « Patch Tuesday octobre 2026 » (BleepingComputer)</li>
-        <li>Microsoft : « Patch Tuesday octobre 2026, récapitulatif » (IT-Connect)</li>
-        <li>NIS2 : « NIS2 à l'ordre du jour de l'Assemblée » (Next)</li>
-        <li>NIS2 : « NIS2 en France » (OpenKRITIS)</li>
-        <li>Wi-Fi 7 : « Wi-Fi 6 et Wi-Fi 7 » (Selectra)</li>
-        <li>Wi-Fi 7 : « SFR Box 5G Wi-Fi 7 » (JustGeek)</li>
+        <li>PHP : « PHP2Shell : failles critiques corrigées » (<a href="https://www.helpnetsecurity.com/2026/10/21/php2shell-php-vulnerabilities-patched-cve-2026-109618-cve-2026-109619/" target="_blank" rel="noopener noreferrer">Help Net Security</a>)</li>
+        <li>PHP : « Critical Vulnerabilities in PHP » (<a href="https://cert.europa.eu/publications/security-advisories/2026-018/" target="_blank" rel="noopener noreferrer">CERT-EU</a>)</li>
+        <li>PHP : « PHP ships emergency patches for critical PHP2Shell flaws » (<a href="https://www.bleepingcomputer.com/news/security/php-ships-emergency-patches-for-critical-php2shell-flaws/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>)</li>
+        <li>PHP : « Multiples vulnérabilités dans PHP », alerte CERTFR-2026-ALE-014 (<a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/" target="_blank" rel="noopener noreferrer">CERT-FR</a>)</li>
+        <li>PHP : « PHP : deux failles critiques » (IT-Connect, lien non retrouvé)</li>
+        <li>Fuite de données : « Hauts-de-France : cyberattaque chez Atexo et Docaposte » (<a href="https://www.leto.legal/news/region-hauts-de-france-fuite-donnees-atexo-docaposte-rib-2026" target="_blank" rel="noopener noreferrer">Leto</a>)</li>
+        <li>Fuite de données : « Fuite de données à la Région Hauts-de-France » (<a href="https://next.ink/brief-article/fuite-de-donnees-a-la-region-hauts-de-france-avec-potentiellement-des-rib/" target="_blank" rel="noopener noreferrer">Next</a>)</li>
+        <li>Fuite de données : « Une cyberattaque frappe les Hauts-de-France » (<a href="https://www.clubic.com/actualite-632503-une-cyberattaque-frappe-les-hauts-de-france-et-expose-potentiellement-des-rib.html" target="_blank" rel="noopener noreferrer">Clubic</a>)</li>
+        <li>Fuite de données : « Fuite Hauts-de-France, carte Génération et RIB » (<a href="https://selectra.info/telecom/actualites/marche/fuite-hauts-de-france-carte-generation-rib" target="_blank" rel="noopener noreferrer">Selectra</a>)</li>
+        <li>Fuite de données : « Plus de 500 000 personnes touchées » (AFP, lien non retrouvé)</li>
+        <li>Microsoft : « October 2026 Patch Tuesday fixes 1,411 flaws » (<a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>)</li>
+        <li>Microsoft : « Patch Tuesday octobre 2026, récapitulatif » (<a href="https://www.it-connect.fr/patch-tuesday-octobre-2026-recapitulatif/" target="_blank" rel="noopener noreferrer">IT-Connect</a>)</li>
+        <li>Microsoft : « CISA adds Microsoft Windows Shell flaw to its KEV catalog » (<a href="https://securityaffairs.com/200965/hacking/u-s-cisa-adds-microsoft-windows-shell-flaw-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer">Security Affairs</a>)</li>
+        <li>Microsoft : « Ivanti warns of Connect Secure zero-day » (<a href="https://www.bleepingcomputer.com/news/security/ivanti-warns-of-connect-secure-zero-day-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>)</li>
+        <li>NIS2 : « NIS2 à l'ordre du jour de l'Assemblée » (<a href="https://next.ink/brief-article/alleluia-la-transposition-de-nis2-est-enfin-a-lordre-du-jour-de-lassemblee-nationale/" target="_blank" rel="noopener noreferrer">Next</a>)</li>
+        <li>NIS2 : « NIS2 en France », avis d'expert (<a href="https://www.forvismazars.com/fr/fr/insights/publications-et-evenements/avis-d-experts/avis-d-expert-nis2-en-france" target="_blank" rel="noopener noreferrer">Forvis Mazars</a>)</li>
+        <li>NIS2 : renvoi de la France devant la CJUE (<a href="https://digital-strategy.ec.europa.eu/en/news/commission-refers-ireland-spain-france-and-netherlands-court-justice-failing-transpose-rules" target="_blank" rel="noopener noreferrer">Commission européenne</a>)</li>
+        <li>NIS2 : « NIS2 en France » (OpenKRITIS, lien non retrouvé)</li>
+        <li>Wi-Fi 7 : « Wi-Fi 6 et Wi-Fi 7 » (<a href="https://selectra.info/telecom/actualites/marche/wifi-6-wifi-7-changer-box-routeur" target="_blank" rel="noopener noreferrer">Selectra</a>)</li>
+        <li>Wi-Fi 7 : « SFR Box 5G Wi-Fi 7 » (<a href="https://www.justgeek.fr/?p=152987" target="_blank" rel="noopener noreferrer">JustGeek</a>)</li>
+        <li>Wi-Fi 7 : « Wi-Fi 7 » (<a href="https://en.wikipedia.org/wiki/Wi-Fi_7" target="_blank" rel="noopener noreferrer">Wikipédia</a>)</li>
       </ul>
     </div>
     <div>

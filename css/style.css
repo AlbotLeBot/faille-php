@@ -318,3 +318,16 @@ details[open] summary{border-bottom:1px solid #c3cbdc;background:var(--paper)}
   .card{transition:none}
   .card:hover{transform:none}
 }
+
+/* encadrés « À noter » et sections « En détail » */
+.maj{margin:2rem 0 0;padding:1.2rem 1.4rem;background:#FFF4D6;border:2px solid var(--amber);border-left:10px solid var(--amber);max-width:46rem;color:var(--text)}
+.maj h3{font-size:1.15rem;margin-bottom:.4rem}
+.maj p{font-size:.98rem}
+.maj p:last-child{margin:0}
+.maj a,.det a{text-underline-offset:3px;font-weight:500}
+.det h3{font-size:1.3rem;margin-top:2rem}
+.det ul{padding-left:1.2rem;margin:0 0 1em}
+.det li{margin-bottom:.45rem}
+.det .rules{max-width:none}
+.boxes-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:60rem){.boxes-2{grid-template-columns:1fr}}

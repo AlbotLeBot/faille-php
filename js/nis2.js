@@ -1,5 +1,5 @@
 /* Page « NIS2 » : exercice « Vrai ou faux ? ». Nécessite script.js.
-   Toutes les affirmations reposent sur les faits de la revue de presse. */
+   Les affirmations reposent sur la revue de presse, corrigée par les sources (report du 7 octobre, adoption du 17 novembre). */
 
 var AFFIRMATIONS = [
   { t: "NIS2 est une loi inventée par la France.", v: false,
@@ -7,11 +7,13 @@ var AFFIRMATIONS = [
   { t: "La France aurait dû appliquer NIS2 avant le 17 octobre 2024.", v: true,
     e: "C'était la date limite. La France a du retard." },
   { t: "La loi française sur NIS2 est déjà votée depuis 2024.", v: false,
-    e: "Le 17 octobre 2024 était la date limite, pas la date du vote. Le projet de loi n'est examiné à l'Assemblée nationale que depuis le 7 octobre 2026." },
+    e: "Le 17 octobre 2024 était la date limite, pas la date du vote. L'examen prévu à l'Assemblée le 7 octobre 2026 a été reporté. Le texte n'a été adopté en première lecture que le 17 novembre 2026, et le parcours n'est pas terminé." },
   { t: "En juillet 2026, la Commission européenne a renvoyé la France devant la justice européenne pour son retard.", v: true,
     e: "C'est bien ce qui s'est passé en juillet 2026, à cause du retard pour appliquer la directive." },
   { t: "L'ANSSI a publié un guide de bonnes pratiques appelé ReCyF.", v: true,
-    e: "L'ANSSI, l'agence française de cybersécurité, a publié ce guide en attendant que la loi soit votée." }
+    e: "L'ANSSI, l'agence française de cybersécurité, a publié ce guide en attendant que la loi soit votée." },
+  { t: "L'Assemblée nationale a adopté le texte en première lecture le 17 novembre 2026.", v: true,
+    e: "C'est exact. Ce n'est pas la fin du parcours : une commission mixte paritaire (CMP) doit encore se réunir, sans date donnée." }
 ];
 
 /* Logique pure (testable avec node) */
